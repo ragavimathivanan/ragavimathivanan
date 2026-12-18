@@ -12,20 +12,13 @@ I'm passionate about data analytics, data visualization, and turning raw data in
 - Tableau
 
 📊 Internship Projects
-
- 1. Data Cleaning & Structural Validation
-Cleaning messy datasets, handling missing values, removing duplicates, and maintaining a cleaning log.
-
- 2. Customer Churn Analysis
+1. Customer Churn Analysis
 Analyzing customer churn patterns and identifying factors that influence customer retention.
 
- 3. Web Traffic Analytics
-Understanding website traffic, visitor journeys, engagement, and conversion drop-offs.
-
- 4. Geospatial Data Analysis
+2. Geospatial Data Analysis
 Analyzing regional sales and identifying potential business expansion areas.
 
- 5. Interactive Dashboard Development
+3. Interactive Dashboard Development
 Building interactive dashboards with KPIs, charts, and filters.
 
 Project status: Approved tasks; implementation and documentation in progress.
