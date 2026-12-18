@@ -1,4 +1,5 @@
- Hi, I'm Ragavi! 👋
+Hi, I'm Ragavi! 👋
+ 
 🎓 Engineering Student | Aspiring Data Analyst
 
 I'm passionate about data analytics, data visualization, and turning raw data into meaningful business insights.
